@@ -1,0 +1,16 @@
+StudentId,StudentName,Class,Section,City,Marks
+101,Anshuman,10,A,Bangalore,89
+102,Rahul,9,B,Delhi,76
+103,Priya,10,A,Mumbai,91
+104,Amit,8,C,Hyderabad,67
+105,Sneha,9,B,Pune,88
+106,Rohit,10,A,Bangalore,72
+107,Karan,8,C,Chennai,64
+108,Priya,7,A,Kolkata,95
+109,Anshuman,9,B,Delhi,81
+110,Rahul,10,A,Bangalore,78
+111,Vikash,7,C,Hyderabad,69
+112,Sneha,8,B,Mumbai,84
+113,Amit,9,A,Pune,73
+114,Rohit,10,C,Chennai,92
+115,Karan,7,B,Bangalore,66
